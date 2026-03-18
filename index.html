@@ -1,0 +1,38 @@
+<!--Calculadora Davi Ramos -->
+<!--RGM: 11252100251-->
+<!--Análise e desenvolvimnto de sistemas-->
+<!--Prof: Flávio Francisco da Silva-->
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Calculadora Simples</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-dark text-light d-flex justify-content-center align-items-center vh-100">
+
+  <div class="card p-4 shadow-lg" style="width: 300px;">
+    <h3 class="text-center mb-3">Calculadora</h3>
+    
+    <div class="mb-3">
+      <input type="number" id="n1" class="form-control" placeholder="Digite o primeiro número">
+    </div>
+    <div class="mb-3">
+      <input type="number" id="n2" class="form-control" placeholder="Digite o segundo número">
+    </div>
+
+    <div class="d-flex justify-content-between mb-3">
+      <button class="btn btn-primary" onclick="calcular('+', mostrarResultado)">+</button>
+      <button class="btn btn-danger" onclick="calcular('-', mostrarResultado)">-</button>
+      <button class="btn btn-success" onclick="calcular('*', mostrarResultado)">x</button>
+      <button class="btn btn-warning" onclick="calcular('/', mostrarResultado)">÷</button>
+    </div>
+
+    <div class="alert alert-info text-center" id="resultado">Resultado: </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
